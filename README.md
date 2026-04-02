@@ -1,0 +1,2 @@
+FedEx manages a complex global logistics network involving shipments across multiple countries, vendors, and transportation modes. Ensuring timely delivery while minimizing logistics costs is a major challenge.
+This project aims to analyze shipment data to identify patterns that affect delivery performance, shipment cost, and operational efficiency. By performing exploratory data analysis on shipment records, the goal is to uncover insights that help improve logistics planning, reduce delays, and optimize transportation strategies.
